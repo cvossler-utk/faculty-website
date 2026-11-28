@@ -11,3 +11,10 @@ html, body {
   overflow-x: hidden !important;
   max-width: 100%;
 }
+body {
+  background-color: #ffffff !important;
+}
+#page {
+  box-shadow: none !important;
+  border: none !important;
+}
