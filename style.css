@@ -19,7 +19,6 @@ body {
   box-shadow: none !important;
   border: none !important;
 }
-*/
 
 #orange-bar {
   position: relative !important;
@@ -31,6 +30,7 @@ body {
   width: 100%;
   margin: 0 auto !important;
 }
+*/
 
 @media (min-width: 768px) {
   #megamenu {
